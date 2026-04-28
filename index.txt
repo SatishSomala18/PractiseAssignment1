@@ -1,0 +1,43 @@
+What is Java?
+Java is a high-level, object-oriented, platform-independent programming language used to develop applications.
+
+
+Why is Java platform independent?
+Java is platform independent because it compiles code into bytecode, which runs on the JVM (Java Virtual Machine) instead of directly on the operating system.
+
+
+What is JVM, JRE, and JDK?
+JVM: Executes Java bytecode
+JRE: JVM + libraries required to run Java programs
+JDK: JRE + development tools used to build Java programs
+
+
+What is OOP?
+OOP (Object Oriented Programming) is a programming approach based on objects containing data and methods.
+
+
+What are the four OOP principles?
+Encapsulation, Inheritance, Polymorphism, Abstraction
+
+
+What is Encapsulation?
+Encapsulation is wrapping data and methods into one unit (class) and hiding data using private variables with public getters and setters.
+
+
+What is Inheritance?
+Inheritance allows one class to acquire the properties and behavior of another class using the extends keyword.
+
+
+What is Polymorphism?
+Polymorphism means one method call can behave differently depending on the object reference.
+
+
+What is the difference between == and equals()?
+== compares memory references
+equals() compares actual content
+
+
+What is the static keyword?
+Static members belong to the class, not to objects, and can be accessed without creating an object.
+
+
